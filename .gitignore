@@ -1,16 +1,70 @@
+# Python bytecode
 *.pyc
-*.json
+*.py[cod]
+*$py.class
+__pycache__/
 
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
 
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+数据库.db
+
+# Configuration files with sensitive data
+config.toml
+request.toml
+
+# Progress files
+progress_*.json
+
+# Output data files (keep example files)
+user_*_weibo.json
+filtered_weibos.json
+
+# Keep these files
+!requirements.json
+!package.json
+
+# Log files
+*.log
+logs/
+app.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Demo and test files
 demo.*
 test.*
 test_*
 
-# uv.lock
-# pyproject.toml
-# .python-version
+# uv package manager files
+uv.lock
 
-.vscode/
-app.log
-
-数据库.db
+# ai
+.claude
